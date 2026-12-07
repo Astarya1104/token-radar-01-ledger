@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Launch Radar — a ledger that accounts for all 758</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="mark">◈</span>
+    <div>
+      <h1>Token Launch Radar</h1>
+      <p class="sub" id="strap">a protocol's launch is the token it may issue one day — every value here is the entry's own claim, never make.fun's</p>
+    </div>
+  </div>
+  <dl class="meta" id="meta"></dl>
+</header>
+
+<section class="ledgerbar" id="ledgerbar" aria-label="the 758-protocol ledger">
+  <h2 class="k">The ledger — every protocol in the snapshot, accounted for</h2>
+  <div class="ledgerstrip" id="ledgerstrip"></div>
+  <p class="arith" id="arith"></p>
+</section>
+
+<section class="masthead">
+  <div class="card model">
+    <h2 class="k">The value model — fitted, then tested held-out twice</h2>
+    <p class="note">implied value = TVL × the market's own mcap/TVL multiple, the multiple fitted on the snapshot's token-bearing records and held out, not written by hand.</p>
+    <table class="terms" id="terms"></table>
+    <p class="fn" id="formula"></p>
+    <div class="scores" id="scores"></div>
+    <p class="fn" id="bootline"></p>
+    <p class="fn dim" id="insample"></p>
+    <div class="drops" id="drops"></div>
+  </div>
+  <div class="card know">
+    <h2 class="k">What this radar cannot know</h2>
+    <ul id="cannotknow"></ul>
+  </div>
+</section>
+
+<section class="controls">
+  <div class="ctlgroup">
+    <label class="lbl" for="q">filter</label>
+    <input id="q" type="search" placeholder="name, slug, category, chain…" autocomplete="off">
+  </div>
+  <div class="ctlgroup">
+    <label class="lbl" for="cat">category</label>
+    <select id="cat"></select>
+  </div>
+  <div class="ctlgroup">
+    <label class="lbl" for="view">view</label>
+    <select id="view">
+      <option value="board">ranked board (by implied value)</option>
+      <option value="hourly">ranked board (by net $/hour)</option>
+      <option value="watch">watchlist only</option>
+      <option value="excluded">excluded ledger rows</option>
+      <option value="all">the full ledger — all 758</option>
+    </select>
+  </div>
+  <div class="ctlgroup right">
+    <span class="count" id="count"></span>
+  </div>
+</section>
+
+<main>
+  <table class="board" id="board">
+    <thead id="head"></thead>
+    <tbody id="body"></tbody>
+  </table>
+</main>
+
+<aside class="drawer" id="drawer" hidden></aside>
+
+<footer class="foot" id="foot"></footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
