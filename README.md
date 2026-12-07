@@ -46,3 +46,12 @@ too, so the PNG bytes reproduce.
 
 It is a one-day snapshot; it cannot know team intent; a high implied value is not a deposit
 recommendation. The dashboard lists the full eight.
+
+## Live status
+
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Astarya1104/token-radar-01-ledger/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Astarya1104/token-radar-01-ledger/reward.svg)](https://make.fun/bounty/token-radar-01)
+
+Built for [make.fun](https://make.fun)'s **Build the best token launch radar** bounty (`token-radar-01`).
+Entry: `Astarya1104/token-radar-01-ledger`.
